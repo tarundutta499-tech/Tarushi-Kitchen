@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarushi Kitchen | Veg Tiffin Center Greater Noida</title>
+    <meta name="description"
+        content="Premium Pure Veg Tiffin Service in Greater Noida for students and professionals. Fresh, home-style meals delivered daily.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <h2>Tarushi <span>Kitchen</span></h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#plans">Tiffin Plans</a></li>
+            <li><a href="#terms">Terms</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="cta-btn pulse-glow" onclick="openWhatsApp('General Inquiry')">Book Tiffin</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="slide-up">Pure Veg Meals, <br><span class="highlight">Like Home.</span></h1>
+            <p class="fade-in">Greater Noida's premium pure-veg tiffin center. Carefully cooked homestyle meals crafted
+                specifically for students and professionals missing the healthy taste of home.</p>
+            <div class="hero-buttons fade-in-delayed">
+                <a href="#plans" class="btn primary-btn">View Plans</a>
+                <a href="#contact" class="btn secondary-btn">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-image zoom-in">
+            <div class="image-wrapper">
+                <img src="assets/veg_thali_hero.png" alt="Premium Veg Thali">
+                <div class="floating-badge">
+                    <span>🌱 100% Veg</span>
+                    <small>Fresh & Hygienic</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="icon">�</div>
+            <h3>For Students & Pros</h3>
+            <p>Nutritious, non-oily food designed for daily consumption to keep you active and healthy.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">�</div>
+            <h3>Pure Vegetarian</h3>
+            <p>100% pure veg cooking adhering to strict hygiene standards with fresh daily groceries.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🍱</div>
+            <h3>Homestyle Taste</h3>
+            <p>No heavy restaurant spices! Enjoy the soothing and reliable taste of 'Ghar ka Khana'.</p>
+        </div>
+    </section>
+
+    <!-- Tiffin Plans -->
+    <section id="plans" class="menu-section">
+        <div class="section-title">
+            <h2>Our <span class="highlight">Tiffin Plans</span></h2>
+            <p>Flexible, affordable meal options for your daily needs.</p>
+        </div>
+
+        <div class="menu-grid" style="justify-content: center; display: flex; flex-wrap: wrap; gap: 40px;">
+
+            <!-- Plan 1 -->
+            <div class="menu-card" style="max-width: 400px; width: 100%;">
+                <div class="card-img" style="height: 250px;">
+                    <img src="assets/veg_thali_hero.png" alt="Normal Meal" style="object-position: center;">
+                </div>
+                <div class="card-content">
+                    <h3>Single Meal (Casual)</h3>
+                    <p>Perfect for trying out our food or ordering whenever you feel hungry. Includes complete veg
+                        homestyle meal.</p>
+                    <div class="card-footer" style="padding-top: 20px; border-top: 1px solid var(--border-glass);">
+                        <div>
+                            <span class="price">₹100</span><small style="color: var(--text-muted);"> / meal</small>
+                        </div>
+                        <button class="add-btn" title="Order Now" data-plan="Single Meal (Casual)"
+                            data-price="100">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plan 2 -->
+            <div class="menu-card"
+                style="max-width: 400px; width: 100%; border-color: var(--accent-primary); box-shadow: 0 0 20px rgba(239, 68, 68, 0.15);">
+                <div class="card-img" style="height: 250px;">
+                    <img src="assets/tiffin_box.png" alt="Monthly Tiffin">
+                    <span class="tag">Best Value</span>
+                </div>
+                <div class="card-content">
+                    <h3>Monthly Subscriber</h3>
+                    <p>Highly discounted rate for regular subscribers. Get fresh, hot meals delivered to your hostel or
+                        PG daily.</p>
+                    <div class="card-footer" style="padding-top: 20px; border-top: 1px solid var(--border-glass);">
+                        <div>
+                            <span class="price highlight">₹80</span><small style="color: var(--text-muted);"> /
+                                meal</small>
+                        </div>
+                        <button class="add-btn" title="Subscribe" data-plan="Monthly Subscriber"
+                            data-price="80">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Terms & Conditions Section -->
+    <section id="terms" class="terms-section" style="padding: 100px 5%; background: var(--bg-darker);">
+        <div class="section-title">
+            <h2>Terms & <span class="highlight">Conditions</span></h2>
+            <p>Please read our monthly service guidelines to ensure smooth delivery.</p>
+        </div>
+
+        <div class="terms-container"
+            style="max-width: 800px; margin: 0 auto; background: var(--card-bg); padding: 50px; border-radius: 24px; border: 1px solid var(--border-glass); transition: 0.3s;">
+            <ul style="list-style: none; padding: 0;">
+                <li style="margin-bottom: 30px; padding-left: 50px; position: relative;">
+                    <span
+                        style="position: absolute; left: 0; top: -5px; font-size: 2rem; color: var(--accent-primary);">📅</span>
+                    <h3 style="margin-bottom: 5px; font-size: 1.2rem;">Sunday is OFF</h3>
+                    <p style="color: var(--text-muted);">The kitchen remains strictly closed on Sundays. Billing and
+                        final payouts are dynamically calculated counting exactly the valid working days left in your
+                        cycle.</p>
+                </li>
+                <li style="margin-bottom: 30px; padding-left: 50px; position: relative;">
+                    <span style="position: absolute; left: 0; top: -5px; font-size: 2rem;">📢</span>
+                    <h3 style="margin-bottom: 5px; font-size: 1.2rem;">Prior Intimation Required</h3>
+                    <p style="color: var(--text-muted);">If you do not require the tiffin on a specific day (e.g.,
+                        traveling, visiting home, or eating out), you must inform us in advance.</p>
+                </li>
+                <li style="margin-bottom: 30px; padding-left: 50px; position: relative;">
+                    <span style="position: absolute; left: 0; top: -5px; font-size: 2rem;">✅</span>
+                    <h3 style="margin-bottom: 5px; font-size: 1.2rem; color: #10b981;">Carry-Forward Days</h3>
+                    <p style="color: var(--text-muted);">If you inform us beforehand without fail, that unused meal day
+                        will be carried forward to the next month or properly adjusted in your final payout.</p>
+                </li>
+                <li style="padding-left: 50px; position: relative;">
+                    <span style="position: absolute; left: 0; top: -5px; font-size: 2rem;">❌</span>
+                    <h3 style="margin-bottom: 5px; font-size: 1.2rem; color: #ef4444;">No Intimation = No Carry-Forward
+                    </h3>
+                    <p style="color: var(--text-muted);">If there is no prior intimation by the cutoff time, your meal
+                        will be cooked & processed. It will NOT carry forward and will be counted as consumed against
+                        your balance.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Tarushi <span>Kitchen</span></h2>
+                <p>Nutritious, fresh, pure vegetarian homestyle tiffin service catering to the daily needs of students
+                    and professionals in Greater Noida.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#plans">Tiffin Plans</a></li>
+                    <li><a href="#terms">Terms</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>� Tarun Dutt (WhatsApp Oders): +91 96641 43424</p>
+                <p>� Shilpa Dutt (Operations): +91 86907 71143</p>
+                <p>📍 Delivering to Knowledge Park, Pari Chowk & across Greater Noida</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tarushi Kitchen. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
